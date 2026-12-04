@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-25T18:59:46.834Z",
+  "updated_at": "2026-12-04T08:42:23.600Z",
   "data": {
     "events": [
       {
@@ -12,17 +12,17 @@
         "guests": 1,
         "budget": 0,
         "type": "Медтех",
-        "status": "Процессинг",
+        "status": "Архив",
         "progress": 20,
         "createdAt": "2026-09-29T18:00:00.000Z",
-        "updatedAt": "2026-10-12T18:13:51.141Z",
+        "updatedAt": "2026-11-30T07:16:05.967Z",
         "dateFrom": "2026-10-05",
         "dateTo": "2026-10-05",
         "sector": "Медтех",
         "company": "",
         "initiator": "Лапшина Анна",
         "participants": 1,
-        "stage": "PROCESSING",
+        "stage": "ARCHIVE",
         "services": [
           {
             "id": "onenote-kurgan-2026-10-05-service-1",
@@ -122,6 +122,13 @@
         "nextStep": "",
         "timeline": [
           {
+            "id": "timeline-1796022965967-54e96d376dd9a8",
+            "eventId": "onenote-kurgan-2026-10-05",
+            "text": "Стадия изменена: Архив",
+            "timestamp": "2026-11-30T07:16:05.967Z",
+            "source": "system"
+          },
+          {
             "id": "timeline-1791828831141-4451085e159838",
             "eventId": "onenote-kurgan-2026-10-05",
             "text": "Стадия изменена: Процессинг",
@@ -146,17 +153,17 @@
         "guests": 0,
         "budget": 0,
         "type": "Янсен",
-        "status": "Процессинг",
+        "status": "Архив",
         "progress": 50,
         "createdAt": "2026-09-29T18:00:00.000Z",
-        "updatedAt": "2026-10-12T18:14:10.808Z",
+        "updatedAt": "2026-11-30T07:15:59.299Z",
         "dateFrom": "2026-09-25",
         "dateTo": "2026-09-26",
         "sector": "Янсен",
         "company": "",
         "initiator": "",
         "participants": 0,
-        "stage": "PROCESSING",
+        "stage": "ARCHIVE",
         "services": [
           {
             "id": "onenote-lvn35b62shc-service-1",
@@ -284,6 +291,13 @@
         "nextStep": "",
         "timeline": [
           {
+            "id": "timeline-1796022959299-b456b861657f",
+            "eventId": "onenote-lvn35b62shc",
+            "text": "Стадия изменена: Архив",
+            "timestamp": "2026-11-30T07:15:59.299Z",
+            "source": "system"
+          },
+          {
             "id": "timeline-1791828850808-04cee71fbda668",
             "eventId": "onenote-lvn35b62shc",
             "text": "Стадия изменена: Процессинг",
@@ -308,17 +322,17 @@
         "guests": 40,
         "budget": 0,
         "type": "Янсен",
-        "status": "Процессинг",
+        "status": "Архив",
         "progress": 69,
         "createdAt": "2026-09-29T18:00:00.000Z",
-        "updatedAt": "2026-10-12T18:14:06.924Z",
+        "updatedAt": "2026-11-30T07:15:53.532Z",
         "dateFrom": "2026-09-19",
         "dateTo": "2026-09-19",
         "sector": "Янсен",
         "company": "Johnson & Johnson",
         "initiator": "Грибкова Анна",
         "participants": 40,
-        "stage": "PROCESSING",
+        "stage": "ARCHIVE",
         "services": [
           {
             "id": "onenote-p3nd7q6zyvl-service-1",
@@ -498,6 +512,13 @@
         "nextStep": "PO",
         "timeline": [
           {
+            "id": "timeline-1796022953532-a5a2addb109d28",
+            "eventId": "onenote-p3nd7q6zyvl",
+            "text": "Стадия изменена: Архив",
+            "timestamp": "2026-11-30T07:15:53.532Z",
+            "source": "system"
+          },
+          {
             "id": "timeline-1791828846924-75eb2f349ce628",
             "eventId": "onenote-p3nd7q6zyvl",
             "text": "Стадия изменена: Процессинг",
@@ -522,17 +543,17 @@
         "guests": 40,
         "budget": 0,
         "type": "Янсен",
-        "status": "Процессинг",
+        "status": "Архив",
         "progress": 0,
         "createdAt": "2026-09-29T18:00:00.000Z",
-        "updatedAt": "2026-10-12T18:14:15.075Z",
+        "updatedAt": "2026-11-30T07:16:02.495Z",
         "dateFrom": "2026-10-03",
         "dateTo": "2026-10-03",
         "sector": "Янсен",
         "company": "",
         "initiator": "Лысенко Ирина",
         "participants": 40,
-        "stage": "PROCESSING",
+        "stage": "ARCHIVE",
         "services": [
           {
             "id": "onenote-z6nzvnqmcwc-service-1",
@@ -629,6 +650,13 @@
         "waitingItems": [],
         "nextStep": "",
         "timeline": [
+          {
+            "id": "timeline-1796022962495-6c56b644c4f708",
+            "eventId": "onenote-z6nzvnqmcwc",
+            "text": "Стадия изменена: Архив",
+            "timestamp": "2026-11-30T07:16:02.495Z",
+            "source": "system"
+          },
           {
             "id": "timeline-1791828855075-f921e606f20428",
             "eventId": "onenote-z6nzvnqmcwc",
@@ -830,17 +858,17 @@
         "guests": 30,
         "budget": 0,
         "type": "Вистакон",
-        "status": "Процессинг",
+        "status": "Архив",
         "progress": 0,
         "createdAt": "2026-09-29T18:00:00.000Z",
-        "updatedAt": "2026-09-29T18:00:00.000Z",
+        "updatedAt": "2026-11-30T07:15:42.407Z",
         "dateFrom": "2026-09-01",
         "dateTo": "2026-09-01",
         "sector": "Вистакон",
         "company": "Kenvue — сотрудники",
         "initiator": "Сиротина Ксения",
         "participants": 30,
-        "stage": "PROCESSING",
+        "stage": "ARCHIVE",
         "services": [
           {
             "id": "onenote-xsnmq4w543n-service-1",
@@ -914,6 +942,13 @@
         "nextStep": "",
         "timeline": [
           {
+            "id": "timeline-1796022942407-8873ed63314828",
+            "eventId": "onenote-xsnmq4w543n",
+            "text": "Стадия изменена: Архив",
+            "timestamp": "2026-11-30T07:15:42.407Z",
+            "source": "system"
+          },
+          {
             "id": "onenote-xsnmq4w543n-timeline-1",
             "eventId": "onenote-xsnmq4w543n",
             "text": "Отправила яхтам письмо",
@@ -931,17 +966,17 @@
         "guests": 0,
         "budget": 0,
         "type": "Кенвью",
-        "status": "Процессинг",
+        "status": "Архив",
         "progress": 50,
         "createdAt": "2026-09-29T18:00:00.000Z",
-        "updatedAt": "2026-09-29T18:00:00.000Z",
+        "updatedAt": "2026-11-30T07:15:47.286Z",
         "dateFrom": "2026-09-13",
         "dateTo": "2026-09-17",
         "sector": "Кенвью",
         "company": "Kenvue — сотрудники",
         "initiator": "",
         "participants": 0,
-        "stage": "PROCESSING",
+        "stage": "ARCHIVE",
         "services": [
           {
             "id": "onenote-id-2643-service-1",
@@ -1075,6 +1110,13 @@
         "waitingItems": [],
         "nextStep": "",
         "timeline": [
+          {
+            "id": "timeline-1796022947286-629e60a54fb4f",
+            "eventId": "onenote-id-2643",
+            "text": "Стадия изменена: Архив",
+            "timestamp": "2026-11-30T07:15:47.286Z",
+            "source": "system"
+          },
           {
             "id": "onenote-id-2643-timeline-1",
             "eventId": "onenote-id-2643",
@@ -2055,7 +2097,7 @@
       },
       {
         "id": "event-1794547116578",
-        "title": "Сотрудники_Медтех_Москва",
+        "title": "Арт Виладж Сотрудники",
         "client": "",
         "city": "Москва",
         "date": "2026-12-11",
@@ -2065,7 +2107,7 @@
         "status": "В работе",
         "progress": 0,
         "createdAt": "2026-11-13T05:18:36.578Z",
-        "updatedAt": "2026-11-24T08:52:17.632Z",
+        "updatedAt": "2026-11-25T19:50:02.192Z",
         "dateFrom": "2026-12-11",
         "dateTo": "2026-12-11",
         "sector": "",
@@ -2136,16 +2178,18 @@
             "completedAt": null
           }
         ],
-        "workTourNumbers": [],
+        "workTourNumbers": [
+          "RUS261211100"
+        ],
         "waitingItems": [
           {
             "id": "waiting-1794549912815-82aac13f8df398",
             "text": "ответ по выбранной площадке",
-            "completed": false,
+            "completed": true,
             "createdAt": "2026-11-13T06:05:12.815Z",
-            "completedAt": null,
-            "taskStatus": "waiting",
-            "updatedAt": "2026-11-24T08:52:17.632Z"
+            "completedAt": "2026-11-25T19:49:59.711Z",
+            "taskStatus": "done",
+            "updatedAt": "2026-11-25T19:49:59.711Z"
           },
           {
             "id": "waiting-1794913801015-303aef0b1946",
@@ -2156,6 +2200,13 @@
         ],
         "nextStep": "Согласовать с отелем меню и позиции\n",
         "timeline": [
+          {
+            "id": "timeline-1795636202192-e90a9021c59398",
+            "eventId": "event-1794547116578",
+            "text": "Добавлен номер тура RUS261211100",
+            "timestamp": "2026-11-25T19:50:02.192Z",
+            "source": "system"
+          },
           {
             "id": "timeline-1794913789477-0d4c608cd842b",
             "eventId": "event-1794547116578",
@@ -2223,17 +2274,17 @@
         "guests": 1,
         "budget": 0,
         "type": "Вистакон",
-        "status": "PO",
+        "status": "Процессинг",
         "progress": 0,
         "createdAt": "2026-11-16T07:02:06.742Z",
-        "updatedAt": "2026-11-18T17:08:17.927Z",
+        "updatedAt": "2026-11-30T07:16:18.735Z",
         "dateFrom": "2026-11-19",
         "dateTo": "2026-11-19",
         "sector": "Вистакон",
         "company": "",
         "initiator": "Троицкая/Маева",
         "participants": 1,
-        "stage": "PO",
+        "stage": "PROCESSING",
         "services": [
           {
             "id": "service-1794812526742-4ab3ecd31dd97",
@@ -2470,6 +2521,13 @@
         "nextStep": "",
         "timeline": [
           {
+            "id": "timeline-1796022978735-7baf44a8ed00c",
+            "eventId": "event-1794812526742",
+            "text": "Стадия изменена: Процессинг",
+            "timestamp": "2026-11-30T07:16:18.735Z",
+            "source": "system"
+          },
+          {
             "id": "timeline-1795021697927-73cf497b69d1a",
             "eventId": "event-1794812526742",
             "text": "Стадия изменена: PO",
@@ -2522,17 +2580,17 @@
         "guests": 16,
         "budget": 0,
         "type": "Вистакон",
-        "status": "PO",
+        "status": "Процессинг",
         "progress": 0,
         "createdAt": "2026-11-16T06:56:26.070Z",
-        "updatedAt": "2026-11-16T06:57:12.606Z",
+        "updatedAt": "2026-11-30T07:16:14.254Z",
         "dateFrom": "2026-11-18",
         "dateTo": "2026-11-23",
         "sector": "Вистакон",
         "company": "",
         "initiator": "Липатова Ирина",
         "participants": 16,
-        "stage": "PO",
+        "stage": "PROCESSING",
         "services": [
           {
             "id": "service-1794812186071-0f46e92ec16be",
@@ -2609,6 +2667,13 @@
         "nextStep": "",
         "timeline": [
           {
+            "id": "timeline-1796022974254-e3a1c1ea1e4e78",
+            "eventId": "event-1794812186070",
+            "text": "Стадия изменена: Процессинг",
+            "timestamp": "2026-11-30T07:16:14.254Z",
+            "source": "system"
+          },
+          {
             "id": "timeline-1794812232606-a8772e1bd65a08",
             "eventId": "event-1794812186070",
             "text": "Стадия изменена: PO",
@@ -2661,26 +2726,26 @@
         "guests": 15,
         "budget": 0,
         "type": "Вистакон",
-        "status": "В работе",
+        "status": "PO",
         "progress": 0,
         "createdAt": "2026-11-17T08:40:28.746Z",
-        "updatedAt": "2026-11-24T08:00:10.237Z",
+        "updatedAt": "2026-12-02T10:00:39.623Z",
         "dateFrom": "2026-12-09",
         "dateTo": "2026-12-09",
         "sector": "Вистакон",
         "company": "",
         "initiator": "",
         "participants": 15,
-        "stage": "WORKING",
+        "stage": "PO",
         "services": [
           {
             "id": "service-1794904828747-71d317704b04f8",
             "eventId": "event-1794904828746",
             "type": "venue",
             "title": "Конференц-зал / площадка",
-            "providerName": "Рэдиссон Пермь",
+            "providerName": "Амакс",
             "providerContact": "",
-            "notes": "Зал Парма НДС 22%",
+            "notes": "Заль Лобби",
             "checklist": [
               {
                 "id": "service-venue-1794904828747-b6a5b879fc13e-0",
@@ -2718,7 +2783,8 @@
                 "completed": false,
                 "completedAt": null
               }
-            ]
+            ],
+            "updatedAt": "2026-11-29T17:54:39.247Z"
           }
         ],
         "commonChecklist": [
@@ -2747,7 +2813,9 @@
             "completedAt": null
           }
         ],
-        "workTourNumbers": [],
+        "workTourNumbers": [
+          "RUS261208060"
+        ],
         "waitingItems": [
           {
             "id": "waiting-1794921139529-772ca0408e3738",
@@ -2765,12 +2833,29 @@
           {
             "id": "waiting-1794921718942-0a7af4efd3e76",
             "text": "PO",
-            "completed": false,
-            "createdAt": "2026-11-17T13:21:58.942Z"
+            "completed": true,
+            "createdAt": "2026-11-17T13:21:58.942Z",
+            "completedAt": "2026-11-29T17:54:03.032Z",
+            "taskStatus": "done",
+            "updatedAt": "2026-11-29T17:54:03.032Z"
           }
         ],
-        "nextStep": "Выбрат Отель",
+        "nextStep": "Меню от отеля",
         "timeline": [
+          {
+            "id": "timeline-1795974989096-8e5aa4fab278c",
+            "eventId": "event-1794904828746",
+            "text": "Добавлен номер тура RUS261208060",
+            "timestamp": "2026-11-29T17:56:29.096Z",
+            "source": "system"
+          },
+          {
+            "id": "timeline-1795974880299-916a96edbf8c98",
+            "eventId": "event-1794904828746",
+            "text": "Стадия изменена: PO",
+            "timestamp": "2026-11-29T17:54:40.299Z",
+            "source": "system"
+          },
           {
             "id": "timeline-1794921118696-390d35b55ecad",
             "eventId": "event-1794904828746",
@@ -2795,10 +2880,10 @@
         ],
         "nextStepTask": {
           "taskStatus": "todo",
-          "updatedAt": "2026-11-24T07:59:34.806Z"
+          "updatedAt": "2026-12-02T10:00:39.622Z"
         },
         "attentionFlags": [
-          "important"
+          "urgent"
         ],
         "pinned": false
       },
@@ -2811,17 +2896,17 @@
         "guests": 1,
         "budget": 0,
         "type": "Кенвью",
-        "status": "PO",
+        "status": "Процессинг",
         "progress": 0,
         "createdAt": "2026-11-17T09:31:42.544Z",
-        "updatedAt": "2026-11-18T17:11:23.606Z",
+        "updatedAt": "2026-11-30T07:16:39.550Z",
         "dateFrom": "2026-11-27",
         "dateTo": "2026-11-27",
         "sector": "Кенвью",
         "company": "Кенвью",
         "initiator": "Воронцова",
         "participants": 1,
-        "stage": "PO",
+        "stage": "PROCESSING",
         "services": [
           {
             "id": "service-1794907902544-67f6222d59c1c",
@@ -2945,6 +3030,13 @@
         "nextStep": "",
         "timeline": [
           {
+            "id": "timeline-1796022999550-e1d104133b6f78",
+            "eventId": "event-1794907902544",
+            "text": "Стадия изменена: Процессинг",
+            "timestamp": "2026-11-30T07:16:39.550Z",
+            "source": "system"
+          },
+          {
             "id": "timeline-1795021883606-b019dd2750114",
             "eventId": "event-1794907902544",
             "text": "Стадия изменена: PO",
@@ -2997,17 +3089,17 @@
         "guests": 1,
         "budget": 0,
         "type": "Кенвью",
-        "status": "PO",
+        "status": "Процессинг",
         "progress": 0,
         "createdAt": "2026-11-17T09:26:27.509Z",
-        "updatedAt": "2026-11-18T17:09:06.263Z",
+        "updatedAt": "2026-11-30T07:16:30.477Z",
         "dateFrom": "2026-11-26",
         "dateTo": "2026-11-27",
         "sector": "Кенвью",
         "company": "Кенвью",
         "initiator": "Воронцова Анастасия",
         "participants": 1,
-        "stage": "PO",
+        "stage": "PROCESSING",
         "services": [
           {
             "id": "service-1794907639753-9de0ddcb57514",
@@ -3131,6 +3223,13 @@
         ],
         "nextStep": "",
         "timeline": [
+          {
+            "id": "timeline-1796022990477-70666623cfadf8",
+            "eventId": "event-1794907587508",
+            "text": "Стадия изменена: Процессинг",
+            "timestamp": "2026-11-30T07:16:30.477Z",
+            "source": "system"
+          },
           {
             "id": "timeline-1795021746262-6bf93f890d4fe8",
             "eventId": "event-1794907587508",
@@ -3275,17 +3374,17 @@
         "guests": 1,
         "budget": 0,
         "type": "Медтех",
-        "status": "PO",
+        "status": "Процессинг",
         "progress": 0,
         "createdAt": "2026-11-17T09:14:01.774Z",
-        "updatedAt": "2026-11-18T18:28:52.026Z",
+        "updatedAt": "2026-11-30T07:16:22.191Z",
         "dateFrom": "2026-11-23",
         "dateTo": "2026-11-26",
         "sector": "Медтех",
         "company": "",
         "initiator": "Лысенко Ирина",
         "participants": 1,
-        "stage": "PO",
+        "stage": "PROCESSING",
         "services": [
           {
             "id": "service-1794906841775-8cdef7695802d",
@@ -3511,6 +3610,13 @@
         "nextStep": "",
         "timeline": [
           {
+            "id": "timeline-1796022982191-c04b61cf8511a8",
+            "eventId": "event-1794906841774",
+            "text": "Стадия изменена: Процессинг",
+            "timestamp": "2026-11-30T07:16:22.191Z",
+            "source": "system"
+          },
+          {
             "id": "timeline-1795024049215-b873fdf48353f",
             "eventId": "event-1794906841774",
             "text": "Добавлен номер тура RUS261125124",
@@ -3563,17 +3669,17 @@
         "guests": 20,
         "budget": 0,
         "type": "Янсен",
-        "status": "PO",
+        "status": "Процессинг",
         "progress": 0,
         "createdAt": "2026-11-17T10:08:18.923Z",
-        "updatedAt": "2026-11-24T18:44:29.500Z",
+        "updatedAt": "2026-11-30T07:16:43.340Z",
         "dateFrom": "2026-11-27",
         "dateTo": "2026-11-27",
         "sector": "Янсен",
         "company": "",
         "initiator": "Мещерякова Элеонора",
         "participants": 20,
-        "stage": "PO",
+        "stage": "PROCESSING",
         "services": [
           {
             "id": "service-1794910098923-566e9c0308c3f8",
@@ -3828,6 +3934,13 @@
         ],
         "nextStep": "",
         "timeline": [
+          {
+            "id": "timeline-1796023003340-0729913826353",
+            "eventId": "event-1794910098923",
+            "text": "Стадия изменена: Процессинг",
+            "timestamp": "2026-11-30T07:16:43.340Z",
+            "source": "system"
+          },
           {
             "id": "timeline-1795116481418-41e0940621e9b",
             "eventId": "event-1794910098923",
@@ -4320,17 +4433,17 @@
         "guests": 23,
         "budget": 0,
         "type": "Медтех",
-        "status": "PO",
+        "status": "Процессинг",
         "progress": 0,
         "createdAt": "2026-11-17T12:46:18.755Z",
-        "updatedAt": "2026-11-19T18:58:09.227Z",
+        "updatedAt": "2026-11-30T07:16:33.391Z",
         "dateFrom": "2026-11-26",
         "dateTo": "2026-11-26",
         "sector": "Медтех",
         "company": "",
         "initiator": "Лапшина Анна",
         "participants": 23,
-        "stage": "PO",
+        "stage": "PROCESSING",
         "services": [
           {
             "id": "service-1794919578755-bf12af2949d078",
@@ -4407,6 +4520,13 @@
         "nextStep": "",
         "timeline": [
           {
+            "id": "timeline-1796022993391-9287ab794456e",
+            "eventId": "event-1794919578755",
+            "text": "Стадия изменена: Процессинг",
+            "timestamp": "2026-11-30T07:16:33.391Z",
+            "source": "system"
+          },
+          {
             "id": "timeline-1795021903292-596afa5593015",
             "eventId": "event-1794919578755",
             "text": "Стадия изменена: PO",
@@ -4459,17 +4579,17 @@
         "guests": 1,
         "budget": 0,
         "type": "Янсен",
-        "status": "PO",
+        "status": "Процессинг",
         "progress": 0,
         "createdAt": "2026-11-18T18:29:50.553Z",
-        "updatedAt": "2026-11-24T08:53:47.692Z",
+        "updatedAt": "2026-11-30T07:16:26.978Z",
         "dateFrom": "2026-11-25",
         "dateTo": "2026-11-25",
         "sector": "Янсен",
         "company": "",
         "initiator": "Петров Олег",
         "participants": 1,
-        "stage": "PO",
+        "stage": "PROCESSING",
         "services": [
           {
             "id": "service-1795026590553-da2a11499eb8a8",
@@ -4662,6 +4782,13 @@
         "nextStep": "",
         "timeline": [
           {
+            "id": "timeline-1796022986978-1a89125322a5",
+            "eventId": "event-1795026590553",
+            "text": "Стадия изменена: Процессинг",
+            "timestamp": "2026-11-30T07:16:26.978Z",
+            "source": "system"
+          },
+          {
             "id": "timeline-1795026689042-4e910573ba3c6",
             "eventId": "event-1795026590553",
             "text": "Стадия изменена: PO",
@@ -4707,24 +4834,24 @@
       },
       {
         "id": "event-1795116448471",
-        "title": "18-19дек Красноярск K2NDGQ7BTND",
+        "title": "18-19дек  K2NDGQ7BTND",
         "client": "",
         "city": "Красноярск",
         "date": "2026-12-18",
         "guests": 1,
         "budget": 0,
         "type": "Янсен",
-        "status": "В работе",
+        "status": "PO",
         "progress": 0,
         "createdAt": "2026-11-19T19:27:28.471Z",
-        "updatedAt": "2026-11-24T07:55:52.441Z",
+        "updatedAt": "2026-11-30T07:19:07.885Z",
         "dateFrom": "2026-12-18",
         "dateTo": "2026-12-19",
         "sector": "Янсен",
         "company": "",
         "initiator": "Ирина Егорова",
         "participants": 1,
-        "stage": "WORKING",
+        "stage": "PO",
         "services": [
           {
             "id": "service-1795116448471-0b456c16131a1",
@@ -4887,12 +5014,28 @@
           {
             "id": "waiting-1795116457499-fc3373a05bdb7",
             "text": "расчет от отеля",
+            "completed": true,
+            "createdAt": "2026-11-19T19:27:37.499Z",
+            "completedAt": "2026-11-30T07:19:01.227Z",
+            "taskStatus": "done",
+            "updatedAt": "2026-11-30T07:19:01.227Z"
+          },
+          {
+            "id": "waiting-1796023147885-964e8704f8df18",
+            "text": "PO",
             "completed": false,
-            "createdAt": "2026-11-19T19:27:37.499Z"
+            "createdAt": "2026-11-30T07:19:07.885Z"
           }
         ],
         "nextStep": "",
         "timeline": [
+          {
+            "id": "timeline-1796023031250-298ce9c57abce8",
+            "eventId": "event-1795116448471",
+            "text": "Стадия изменена: PO",
+            "timestamp": "2026-11-30T07:17:11.250Z",
+            "source": "system"
+          },
           {
             "id": "timeline-1795116448471",
             "eventId": "event-1795116448471",
@@ -4911,17 +5054,17 @@
         "guests": 1,
         "budget": 0,
         "type": "Вистакон",
-        "status": "PO",
+        "status": "Процессинг",
         "progress": 0,
         "createdAt": "2026-11-19T20:23:49.311Z",
-        "updatedAt": "2026-11-19T20:29:56.495Z",
+        "updatedAt": "2026-11-30T07:16:36.744Z",
         "dateFrom": "2026-11-26",
         "dateTo": "2026-11-27",
         "sector": "Вистакон",
         "company": "",
         "initiator": "Сиротина Ксения",
         "participants": 1,
-        "stage": "PO",
+        "stage": "PROCESSING",
         "services": [
           {
             "id": "service-1795119829311-ffac4e89ed9cc",
@@ -5046,6 +5189,13 @@
         "nextStep": "",
         "timeline": [
           {
+            "id": "timeline-1796022996744-7ebae4f0e298f8",
+            "eventId": "event-1795119829311",
+            "text": "Стадия изменена: Процессинг",
+            "timestamp": "2026-11-30T07:16:36.744Z",
+            "source": "system"
+          },
+          {
             "id": "timeline-1795120196495-c674edd2299688",
             "eventId": "event-1795119829311",
             "text": "Добавлен номер тура RUS261126208",
@@ -5105,17 +5255,17 @@
         "guests": 15,
         "budget": 0,
         "type": "Янсен",
-        "status": "PO",
+        "status": "Процессинг",
         "progress": 0,
         "createdAt": "2026-11-19T19:54:16.599Z",
-        "updatedAt": "2026-11-24T19:48:02.004Z",
+        "updatedAt": "2026-11-30T07:16:54.875Z",
         "dateFrom": "2026-11-27",
         "dateTo": "2026-11-27",
         "sector": "Янсен",
         "company": "",
         "initiator": "Кондратьева Наталья",
         "participants": 15,
-        "stage": "PO",
+        "stage": "PROCESSING",
         "services": [
           {
             "id": "service-1795118056599-73c79eb4ce86",
@@ -5209,6 +5359,13 @@
         "nextStep": "",
         "timeline": [
           {
+            "id": "timeline-1796023014875-117c16574ad4a",
+            "eventId": "event-1795118056599",
+            "text": "Стадия изменена: Процессинг",
+            "timestamp": "2026-11-30T07:16:54.875Z",
+            "source": "system"
+          },
+          {
             "id": "timeline-1795118361830-485a872b2497a8",
             "eventId": "event-1795118056599",
             "text": "PO получено: готово",
@@ -5270,12 +5427,12 @@
         "stage": "PO",
         "status": "PO",
         "type": "Амджен",
-        "nextStep": "оплатить проживание\nтранфер",
+        "nextStep": "оплатить проживание!\n",
         "date": "2026-12-17",
         "budget": 0,
         "progress": 0,
         "createdAt": "2026-11-24T07:56:54.793Z",
-        "updatedAt": "2026-11-24T07:58:39.438Z",
+        "updatedAt": "2026-11-30T07:39:39.578Z",
         "services": [
           {
             "id": "service-1795507014793-a5bc16dcfda968",
@@ -5284,8 +5441,8 @@
             "title": "Проживание",
             "providerName": "Хилтон",
             "providerContact": "",
-            "notes": "Направила запрос на ваучер и счет",
-            "updatedAt": "2026-11-24T07:57:44.472Z",
+            "notes": "Счет есть. Надо оплатить",
+            "updatedAt": "2026-11-30T07:39:29.966Z",
             "checklist": []
           },
           {
@@ -5347,22 +5504,42 @@
             "title": "Трансфер",
             "providerName": "",
             "providerContact": "",
-            "notes": "",
-            "updatedAt": "2026-11-24T07:56:54.793Z",
+            "notes": "Данные есть. Оформить!",
+            "updatedAt": "2026-11-30T07:39:39.578Z",
             "checklist": []
           }
         ],
         "commonChecklist": [],
-        "workTourNumbers": [],
+        "workTourNumbers": [
+          "RUS261217052"
+        ],
         "waitingItems": [
           {
             "id": "waiting-1795507033820-0232a520c22fe",
             "text": "Ваучер проживание/счет",
-            "completed": false,
-            "createdAt": "2026-11-24T07:57:13.820Z"
+            "completed": true,
+            "createdAt": "2026-11-24T07:57:13.820Z",
+            "completedAt": "2026-11-30T07:19:50.392Z",
+            "taskStatus": "done",
+            "updatedAt": "2026-11-30T07:19:50.392Z"
           }
         ],
         "timeline": [
+          {
+            "id": "efc1d35b-d6e9-4a1e-9ffe-d36758643694",
+            "eventId": "event-1795507014793",
+            "text": "оплатить проживание!: готово",
+            "timestamp": "2026-11-30T07:39:09.364Z",
+            "source": "system",
+            "relatedEntityId": "next-step"
+          },
+          {
+            "id": "timeline-1796024329020-dd4d2911514078",
+            "eventId": "event-1795507014793",
+            "text": "Добавлен номер тура RUS261217052",
+            "timestamp": "2026-11-30T07:38:49.020Z",
+            "source": "system"
+          },
           {
             "id": "timeline-1795507018777-571101837b2288",
             "eventId": "event-1795507014793",
@@ -5379,8 +5556,9 @@
           }
         ],
         "nextStepTask": {
-          "taskStatus": "todo",
-          "updatedAt": "2026-11-24T07:58:39.438Z"
+          "taskStatus": "done",
+          "updatedAt": "2026-11-30T07:39:09.364Z",
+          "deadline": "2026-12-10"
         }
       },
       {
@@ -5484,7 +5662,7 @@
         "budget": 0,
         "progress": 0,
         "createdAt": "2026-11-24T19:24:21.009Z",
-        "updatedAt": "2026-11-25T18:59:43.363Z",
+        "updatedAt": "2026-11-30T07:17:31.379Z",
         "services": [
           {
             "id": "service-1795548261009-d18d64c468a7b",
@@ -5555,6 +5733,12 @@
             "text": "Счет Отель Жак",
             "completed": false,
             "createdAt": "2026-11-24T19:25:33.793Z"
+          },
+          {
+            "id": "waiting-1796023051379-415814128ded88",
+            "text": "Счет за питание",
+            "completed": false,
+            "createdAt": "2026-11-30T07:17:31.379Z"
           }
         ],
         "timeline": [
@@ -5586,6 +5770,9 @@
             "timestamp": "2026-11-24T19:24:21.009Z",
             "source": "system"
           }
+        ],
+        "attentionFlags": [
+          "important"
         ]
       },
       {
@@ -5793,6 +5980,366 @@
         "attentionFlags": [
           "important"
         ]
+      },
+      {
+        "id": "event-1796040052419",
+        "title": "11 дек Корпоратив Кенвью",
+        "dateFrom": "2026-12-10",
+        "dateTo": "2026-12-10",
+        "sector": "Кенвью",
+        "city": "Москва",
+        "company": "",
+        "client": "",
+        "initiator": "Герк Ксения",
+        "participants": 12,
+        "guests": 12,
+        "stage": "WORKING",
+        "status": "В работе",
+        "type": "Кенвью",
+        "nextStep": "",
+        "date": "2026-12-10",
+        "budget": 0,
+        "progress": 0,
+        "createdAt": "2026-11-30T12:00:52.419Z",
+        "updatedAt": "2026-11-30T12:01:43.755Z",
+        "services": [
+          {
+            "id": "service-1796040052419-52bfcb174d1fc",
+            "eventId": "event-1796040052419",
+            "type": "event",
+            "title": "Мероприятие",
+            "providerName": "Лофт Министерство",
+            "providerContact": "",
+            "notes": "",
+            "updatedAt": "2026-11-30T12:01:35.405Z",
+            "checklist": []
+          },
+          {
+            "id": "service-1796040052420-b17a3dfd360be",
+            "eventId": "event-1796040052419",
+            "type": "catering",
+            "title": "Кейтеринг / питание",
+            "providerName": "Ресторан Куршавель",
+            "providerContact": "",
+            "notes": "",
+            "updatedAt": "2026-11-30T12:01:43.755Z",
+            "checklist": []
+          }
+        ],
+        "commonChecklist": [],
+        "workTourNumbers": [],
+        "waitingItems": [],
+        "timeline": [
+          {
+            "id": "timeline-1796040052420",
+            "eventId": "event-1796040052419",
+            "text": "Создана рабочая страница мероприятия",
+            "timestamp": "2026-11-30T12:00:52.420Z",
+            "source": "system"
+          }
+        ]
+      },
+      {
+        "id": "event-1796037139532",
+        "title": "16-17 Кейтеринг HVN479N8QSD",
+        "dateFrom": "2026-12-16",
+        "dateTo": "2026-12-17",
+        "sector": "Медтех",
+        "city": "Москва",
+        "company": "",
+        "client": "",
+        "initiator": "Лысенко Ирина",
+        "participants": 8,
+        "guests": 8,
+        "stage": "WORKING",
+        "status": "В работе",
+        "type": "Медтех",
+        "nextStep": "",
+        "date": "2026-12-16",
+        "budget": 0,
+        "progress": 0,
+        "createdAt": "2026-11-30T11:12:19.532Z",
+        "updatedAt": "2026-11-30T11:13:13.701Z",
+        "services": [
+          {
+            "id": "service-1796037139532-dddd8a1e639c68",
+            "eventId": "event-1796037139532",
+            "type": "catering",
+            "title": "Кейтеринг / питание",
+            "providerName": "Садко",
+            "providerContact": "",
+            "notes": "На 16.12 - к/б и обед 8 чел офис Джонсон\nНа 17.12 обед на 6 чел в ЛПУ\nМеню направила инициатору\n",
+            "updatedAt": "2026-11-30T11:13:13.701Z",
+            "checklist": []
+          }
+        ],
+        "commonChecklist": [],
+        "workTourNumbers": [],
+        "waitingItems": [
+          {
+            "id": "waiting-1796037146897-6fe04dbe3aade8",
+            "text": "согласование меню",
+            "completed": false,
+            "createdAt": "2026-11-30T11:12:26.897Z"
+          },
+          {
+            "id": "waiting-1796037149872-25fa032966ba1",
+            "text": "PO",
+            "completed": false,
+            "createdAt": "2026-11-30T11:12:29.872Z"
+          }
+        ],
+        "timeline": [
+          {
+            "id": "timeline-1796037139532",
+            "eventId": "event-1796037139532",
+            "text": "Создана рабочая страница мероприятия",
+            "timestamp": "2026-11-30T11:12:19.532Z",
+            "source": "system"
+          }
+        ]
+      },
+      {
+        "id": "event-1796036553040",
+        "title": "17-18дек JJNWSG37ZLZ",
+        "dateFrom": "2026-12-17",
+        "dateTo": "2026-12-18",
+        "sector": "Янсен",
+        "city": "Москва",
+        "company": "",
+        "client": "",
+        "initiator": "Кузнецова Ольга",
+        "participants": 4,
+        "guests": 4,
+        "stage": "PO",
+        "status": "PO",
+        "type": "Янсен",
+        "nextStep": "",
+        "date": "2026-12-17",
+        "budget": 0,
+        "progress": 0,
+        "createdAt": "2026-11-30T11:02:33.040Z",
+        "updatedAt": "2026-11-30T11:11:51.900Z",
+        "services": [
+          {
+            "id": "service-1796036553040-d5571a49f7e908",
+            "eventId": "event-1796036553040",
+            "type": "accommodation",
+            "title": "Проживание",
+            "providerName": "Азимут",
+            "providerContact": "",
+            "notes": "",
+            "updatedAt": "2026-11-30T11:11:51.900Z",
+            "checklist": []
+          },
+          {
+            "id": "service-1796036553040-1f00c3e8d8e12",
+            "eventId": "event-1796036553040",
+            "type": "flights",
+            "title": "Авиабилеты",
+            "providerName": "",
+            "providerContact": "",
+            "notes": "",
+            "updatedAt": "2026-11-30T11:02:33.040Z",
+            "checklist": []
+          },
+          {
+            "id": "service-1796036553040-c03f38beb515c8",
+            "eventId": "event-1796036553040",
+            "type": "transfer",
+            "title": "Трансфер",
+            "providerName": "",
+            "providerContact": "",
+            "notes": "",
+            "updatedAt": "2026-11-30T11:02:33.040Z",
+            "checklist": []
+          }
+        ],
+        "commonChecklist": [],
+        "workTourNumbers": [
+          "RUS261217079"
+        ],
+        "waitingItems": [],
+        "timeline": [
+          {
+            "id": "timeline-1796036583034-0a8ea330114b68",
+            "eventId": "event-1796036553040",
+            "text": "Добавлен номер тура RUS261217079",
+            "timestamp": "2026-11-30T11:03:03.034Z",
+            "source": "system"
+          },
+          {
+            "id": "timeline-1796036555255-0f363e395ed328",
+            "eventId": "event-1796036553040",
+            "text": "Стадия изменена: PO",
+            "timestamp": "2026-11-30T11:02:35.255Z",
+            "source": "system"
+          },
+          {
+            "id": "timeline-1796036553040",
+            "eventId": "event-1796036553040",
+            "text": "Создана рабочая страница мероприятия",
+            "timestamp": "2026-11-30T11:02:33.040Z",
+            "source": "system"
+          }
+        ]
+      },
+      {
+        "id": "event-1796029141028",
+        "title": "Кенвью сотрудники",
+        "dateFrom": "2026-12-20",
+        "dateTo": "2026-12-25",
+        "sector": "Кенвью",
+        "city": "Москва, Рн/Д, Новосиб",
+        "company": "",
+        "client": "",
+        "initiator": "Инесса Левочкина",
+        "participants": 30,
+        "guests": 30,
+        "stage": "WORKING",
+        "status": "В работе",
+        "type": "Кенвью",
+        "nextStep": "",
+        "date": "2026-12-20",
+        "budget": 0,
+        "progress": 0,
+        "createdAt": "2026-11-30T08:59:01.028Z",
+        "updatedAt": "2026-11-30T09:42:56.236Z",
+        "services": [
+          {
+            "id": "service-1796029269689-337abff3199598",
+            "eventId": "event-1796029141028",
+            "type": "custom",
+            "title": "Ростов-на-Дону",
+            "providerName": "Арка Отель",
+            "providerContact": "Наталия Тропина <sales@arkahotels.ru>",
+            "notes": "АРКА «Гнесин» - площадь зала 60 кв.м. Стоимость аренды – 64 000руб/день (8ч.)\nКортьярд\n",
+            "updatedAt": "2026-11-30T09:19:32.798Z",
+            "checklist": []
+          },
+          {
+            "id": "service-1796029275021-0f696378efe9",
+            "eventId": "event-1796029141028",
+            "type": "custom",
+            "title": "Новосибирск",
+            "providerName": "",
+            "providerContact": "",
+            "notes": "22 декабря\nКулинарный мастер-класс",
+            "updatedAt": "2026-11-30T09:02:13.967Z",
+            "checklist": []
+          },
+          {
+            "id": "service-1796029295571-38fbc6fb21b57",
+            "eventId": "event-1796029141028",
+            "type": "custom",
+            "title": "Москва",
+            "providerName": "",
+            "providerContact": "",
+            "notes": "23 декабря Мафия/Квиз, 30 чел",
+            "updatedAt": "2026-11-30T09:04:05.645Z",
+            "checklist": []
+          }
+        ],
+        "commonChecklist": [],
+        "workTourNumbers": [],
+        "waitingItems": [
+          {
+            "id": "waiting-1796030379488-2362164384aba",
+            "text": "РнД Запрос в Кортъярд",
+            "completed": false,
+            "createdAt": "2026-11-30T09:19:39.488Z",
+            "updatedAt": "2026-11-30T09:22:41.549Z"
+          },
+          {
+            "id": "waiting-1796031770005-4a717917a1c678",
+            "text": "Новосиб Запрос Домина",
+            "completed": false,
+            "createdAt": "2026-11-30T09:42:50.005Z"
+          },
+          {
+            "id": "waiting-1796031776236-4af15fb64476d",
+            "text": "Новосиб Запрос Космос",
+            "completed": false,
+            "createdAt": "2026-11-30T09:42:56.236Z"
+          }
+        ],
+        "timeline": [
+          {
+            "id": "timeline-1796029298188-04a02f3bc1387",
+            "eventId": "event-1796029141028",
+            "text": "Удалена услуга «Мероприятие»",
+            "timestamp": "2026-11-30T09:01:38.188Z",
+            "source": "system"
+          },
+          {
+            "id": "timeline-1796029295571-c37c24b3500ca8",
+            "eventId": "event-1796029141028",
+            "text": "Добавлена услуга «Москва»",
+            "timestamp": "2026-11-30T09:01:35.571Z",
+            "source": "system"
+          },
+          {
+            "id": "timeline-1796029275022-c9e7e27d82dbf",
+            "eventId": "event-1796029141028",
+            "text": "Добавлена услуга «Новосибирск»",
+            "timestamp": "2026-11-30T09:01:15.022Z",
+            "source": "system"
+          },
+          {
+            "id": "timeline-1796029269689-064bf55852766",
+            "eventId": "event-1796029141028",
+            "text": "Добавлена услуга «Ростов-на-Дону»",
+            "timestamp": "2026-11-30T09:01:09.689Z",
+            "source": "system"
+          },
+          {
+            "id": "timeline-1796029259146-f957a98a383c9",
+            "eventId": "event-1796029141028",
+            "text": "Удалена услуга «Проживание»",
+            "timestamp": "2026-11-30T09:00:59.146Z",
+            "source": "system"
+          },
+          {
+            "id": "timeline-1796029255085-ce6f7a24d7c4f8",
+            "eventId": "event-1796029141028",
+            "text": "Удалена услуга «Проживание»",
+            "timestamp": "2026-11-30T09:00:55.085Z",
+            "source": "system"
+          },
+          {
+            "id": "timeline-1796029240779-903a51d0d1c988",
+            "eventId": "event-1796029141028",
+            "text": "Добавлена услуга «Проживание»",
+            "timestamp": "2026-11-30T09:00:40.779Z",
+            "source": "system"
+          },
+          {
+            "id": "timeline-1796029230839-24219db513038",
+            "eventId": "event-1796029141028",
+            "text": "Добавлена услуга «Проживание»",
+            "timestamp": "2026-11-30T09:00:30.839Z",
+            "source": "system"
+          },
+          {
+            "id": "timeline-1796029141029",
+            "eventId": "event-1796029141028",
+            "text": "Создана рабочая страница мероприятия",
+            "timestamp": "2026-11-30T08:59:01.029Z",
+            "source": "system"
+          }
+        ],
+        "tags": [
+          "Москва",
+          "СПБ",
+          "Ростов",
+          "Казань и Новосибирск"
+        ],
+        "removedServices": {
+          "service-1796029230839-feb2008d5444c": "2026-11-30T09:00:55.084Z",
+          "service-1796029240779-62ed5b77944828": "2026-11-30T09:00:59.146Z",
+          "service-1796029141029-ec5f0c6bcf7ba": "2026-11-30T09:01:38.188Z"
+        },
+        "pinned": true
       }
     ],
     "tasks": [],
@@ -5941,6 +6488,38 @@
         "description": "11 дек ZXNDGJMZJFC",
         "id": "activity-1795550319310-c8b38ec0fdc528",
         "timestamp": "2026-11-24T19:58:39.310Z"
+      },
+      {
+        "eventId": "event-1796040052419",
+        "type": "event",
+        "title": "Создано мероприятие",
+        "description": "11 дек Корпоратив Кенвью",
+        "id": "activity-1796040052420-a288c2d6c78798",
+        "timestamp": "2026-11-30T12:00:52.420Z"
+      },
+      {
+        "eventId": "event-1796037139532",
+        "type": "event",
+        "title": "Создано мероприятие",
+        "description": "16-17 Кейтеринг HVN479N8QSD",
+        "id": "activity-1796037139532-f571982ba48a78",
+        "timestamp": "2026-11-30T11:12:19.532Z"
+      },
+      {
+        "eventId": "event-1796036553040",
+        "type": "event",
+        "title": "Создано мероприятие",
+        "description": "17-18дек JJNWSG37ZLZ",
+        "id": "activity-1796036553040-8c9af35c61767",
+        "timestamp": "2026-11-30T11:02:33.040Z"
+      },
+      {
+        "eventId": "event-1796029141028",
+        "type": "event",
+        "title": "Создано мероприятие",
+        "description": "Кенвью сотрудники",
+        "id": "activity-1796029141029-eef3bb63a1012",
+        "timestamp": "2026-11-30T08:59:01.029Z"
       }
     ],
     "checklistItems": [],
@@ -6076,11 +6655,11 @@
     "floodEntries": [
       {
         "id": "b4318fe6-5606-4ce6-bec3-448392d1c72f",
-        "text": "Казань перенос",
+        "text": "",
         "eventId": "event-1794904828746",
         "status": "new",
         "createdAt": "2026-11-24T07:05:56.929Z",
-        "updatedAt": "2026-11-24T07:06:26.192Z"
+        "updatedAt": "2026-12-02T10:00:57.777Z"
       },
       {
         "id": "ddf37f75-3ff5-444d-804e-24875b88b239",
@@ -6089,18 +6668,50 @@
         "status": "new",
         "createdAt": "2026-11-24T18:41:03.592Z",
         "updatedAt": "2026-11-24T18:41:09.352Z"
+      },
+      {
+        "id": "9bd3f279-76aa-435d-b957-040bb46dd67e",
+        "text": "Увеличение до 25 чел.\nРассадка театр\n",
+        "eventId": "event-1795548261009",
+        "status": "new",
+        "createdAt": "2026-11-30T07:17:42.709Z",
+        "updatedAt": "2026-11-30T07:17:51.666Z"
+      },
+      {
+        "id": "6abec499-b416-4191-a929-9cd7989444ff",
+        "text": "Москва, Ростов,  Новосибирск - мой\nСПб, Казань - Настя Рогова ",
+        "eventId": "event-1796029141028",
+        "status": "new",
+        "createdAt": "2026-11-30T08:59:18.905Z",
+        "updatedAt": "2026-11-30T08:59:57.126Z"
+      },
+      {
+        "id": "3fa81cf7-11d6-4553-96a3-e1253f695cc5",
+        "text": "СПб и Казань Настя Рогова Anastasiya.Rogova@aeroclub-tour.ru>",
+        "eventId": "event-1796029141028",
+        "status": "new",
+        "createdAt": "2026-11-30T08:59:57.340Z",
+        "updatedAt": "2026-11-30T09:00:11.160Z"
+      },
+      {
+        "id": "a0001add-3688-41c4-a5c0-3ca407b72b97",
+        "text": "Жду от отеля меню скорректированное.\n",
+        "eventId": "event-1794904828746",
+        "status": "new",
+        "createdAt": "2026-12-02T10:01:00.146Z",
+        "updatedAt": "2026-12-02T10:01:09.267Z"
       }
     ]
   },
   "record_versions": {
     "events": {
-      "onenote-kurgan-2026-10-05": "2026-10-12T18:13:51.141Z",
-      "onenote-lvn35b62shc": "2026-10-12T18:14:10.808Z",
-      "onenote-p3nd7q6zyvl": "2026-10-12T18:14:06.924Z",
-      "onenote-z6nzvnqmcwc": "2026-10-12T18:14:15.075Z",
+      "onenote-kurgan-2026-10-05": "2026-11-30T07:16:05.967Z",
+      "onenote-lvn35b62shc": "2026-11-30T07:15:59.299Z",
+      "onenote-p3nd7q6zyvl": "2026-11-30T07:15:53.532Z",
+      "onenote-z6nzvnqmcwc": "2026-11-30T07:16:02.495Z",
       "onenote-f5nyb9b9lxs": "2026-10-12T18:13:59.759Z",
-      "onenote-xsnmq4w543n": "2026-10-02T12:06:52.226Z",
-      "onenote-id-2643": "2026-10-02T12:06:52.226Z",
+      "onenote-xsnmq4w543n": "2026-11-30T07:15:42.407Z",
+      "onenote-id-2643": "2026-11-30T07:15:47.286Z",
       "onenote-archive-medtech-spb-10-11-june": "2026-10-02T12:06:52.226Z",
       "onenote-archive-medtech-moscow-10-11-june": "2026-10-02T12:06:52.226Z",
       "onenote-archive-medtech-moscow-03-06-june": "2026-10-02T12:06:52.226Z",
@@ -6110,24 +6721,28 @@
       "onenote-ztn9c53z8sc-b": "2026-10-02T12:06:52.226Z",
       "onenote-hmn2t8fzl72": "2026-10-02T12:06:52.226Z",
       "onenote-jtnh3435nsh": "2026-10-02T12:06:52.226Z",
-      "event-1794547116578": "2026-11-24T08:52:17.632Z",
-      "event-1794812526742": "2026-11-18T17:08:17.927Z",
-      "event-1794812186070": "2026-11-16T06:57:12.606Z",
-      "event-1794904828746": "2026-11-24T08:00:10.237Z",
-      "event-1794907902544": "2026-11-18T17:11:23.606Z",
-      "event-1794907587508": "2026-11-18T17:09:06.263Z",
-      "event-1794906841774": "2026-11-18T18:28:52.026Z",
-      "event-1794910098923": "2026-11-24T18:44:29.500Z",
+      "event-1794547116578": "2026-11-25T19:50:02.192Z",
+      "event-1794812526742": "2026-11-30T07:16:18.735Z",
+      "event-1794812186070": "2026-11-30T07:16:14.254Z",
+      "event-1794904828746": "2026-12-02T10:00:39.623Z",
+      "event-1794907902544": "2026-11-30T07:16:39.550Z",
+      "event-1794907587508": "2026-11-30T07:16:30.477Z",
+      "event-1794906841774": "2026-11-30T07:16:22.191Z",
+      "event-1794910098923": "2026-11-30T07:16:43.340Z",
       "event-1794911675874": "2026-11-24T08:53:08.636Z",
-      "event-1794919578755": "2026-11-19T18:58:09.227Z",
-      "event-1795026590553": "2026-11-24T08:53:47.692Z",
-      "event-1795116448471": "2026-11-24T07:55:52.441Z",
-      "event-1795119829311": "2026-11-19T20:29:56.495Z",
-      "event-1795118056599": "2026-11-24T19:48:02.004Z",
-      "event-1795507014793": "2026-11-24T07:58:39.438Z",
+      "event-1794919578755": "2026-11-30T07:16:33.391Z",
+      "event-1795026590553": "2026-11-30T07:16:26.978Z",
+      "event-1795116448471": "2026-11-30T07:19:07.885Z",
+      "event-1795119829311": "2026-11-30T07:16:36.744Z",
+      "event-1795118056599": "2026-11-30T07:16:54.875Z",
+      "event-1795507014793": "2026-11-30T07:39:39.578Z",
       "event-1795510234103": "2026-11-24T08:52:49.496Z",
-      "event-1795548261009": "2026-11-25T18:59:43.363Z",
-      "event-1795550319309": "2026-11-24T20:02:47.860Z"
+      "event-1795548261009": "2026-11-30T07:17:31.379Z",
+      "event-1795550319309": "2026-11-24T20:02:47.860Z",
+      "event-1796040052419": "2026-11-30T12:01:43.755Z",
+      "event-1796037139532": "2026-11-30T11:13:13.701Z",
+      "event-1796036553040": "2026-11-30T11:11:51.900Z",
+      "event-1796029141028": "2026-11-30T09:42:56.236Z"
     },
     "tasks": {},
     "risks": {},
@@ -6149,7 +6764,11 @@
       "activity-1795507014793-c53f39467acdb8": "2026-11-24T07:56:54.793Z",
       "activity-1795510234103-87afe4ac9501e": "2026-11-24T08:50:34.103Z",
       "activity-1795548261009-2b298025be0c9": "2026-11-24T19:24:21.009Z",
-      "activity-1795550319310-c8b38ec0fdc528": "2026-11-24T19:58:39.310Z"
+      "activity-1795550319310-c8b38ec0fdc528": "2026-11-24T19:58:39.310Z",
+      "activity-1796040052420-a288c2d6c78798": "2026-11-30T12:00:52.420Z",
+      "activity-1796037139532-f571982ba48a78": "2026-11-30T11:12:19.532Z",
+      "activity-1796036553040-8c9af35c61767": "2026-11-30T11:02:33.040Z",
+      "activity-1796029141029-eef3bb63a1012": "2026-11-30T08:59:01.029Z"
     },
     "checklistItems": {},
     "questions": {},
@@ -6168,8 +6787,12 @@
     },
     "budgets": {},
     "floodEntries": {
-      "b4318fe6-5606-4ce6-bec3-448392d1c72f": "2026-11-24T07:06:26.193Z",
-      "ddf37f75-3ff5-444d-804e-24875b88b239": "2026-11-24T18:41:09.352Z"
+      "b4318fe6-5606-4ce6-bec3-448392d1c72f": "2026-12-02T10:00:57.779Z",
+      "ddf37f75-3ff5-444d-804e-24875b88b239": "2026-11-24T18:41:09.352Z",
+      "9bd3f279-76aa-435d-b957-040bb46dd67e": "2026-11-30T07:17:51.667Z",
+      "6abec499-b416-4191-a929-9cd7989444ff": "2026-11-30T08:59:57.129Z",
+      "3fa81cf7-11d6-4553-96a3-e1253f695cc5": "2026-11-30T09:00:11.162Z",
+      "a0001add-3688-41c4-a5c0-3ca407b72b97": "2026-12-02T10:01:09.269Z"
     }
   },
   "tombstones": {
